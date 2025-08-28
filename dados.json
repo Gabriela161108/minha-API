@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "cpf": 1234567890,
+        "nome": "Gabriela",
+        "sobrenome": "Borges",
+        "cidade": "Mogi das Cruzes",
+        "pais": "Brasil",
+        "linkSite": "<a href='https://abrafrutas.org/manga/'>Link</a>",
+        "imagem": "<img src='img/manga.png' width='200px'>"
+    },
+
+    {
+        "id": 2,
+        "cpf": 9876543210,
+        "nome": "Márgarete",
+        "sobrenome": "Flores",
+        "cidade": "Jundiaí",
+        "pais": "Brasil",
+        "linkSite": "<a href='https://kiwieducation.com.br/nz/lifehack/10-curiosidades-sobre-o-kiwi/'>Link</a>",
+        "imagem": "<img src='img/kiwi.png' width='200px'>"        
+    }
+]
